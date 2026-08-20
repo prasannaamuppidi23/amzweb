@@ -1,0 +1,11 @@
+{
+  "name": "amazon-clone-replica",
+  "version": "1.0.0",
+  "description": "A high-fidelity, visually stunning recreation of the Amazon e-commerce platform using HTML, CSS, and JS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Antigravity AI",
+  "license": "ISC"
+}
